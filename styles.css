@@ -366,7 +366,7 @@ h3{font-weight:750}
 @media print{
   @page{size:A4;margin:12mm}
   .site-header,.cv-tools,.cv-footer,.skip-link{display:none!important}
-  body.cv-page{background:#fff!important;color:#111;font-size:10pt}
+  body.cv-page{--body:Arial,sans-serif;--display:Arial,sans-serif;background:#fff!important;color:#111;font-family:Arial,sans-serif;font-size:10pt}
   .cv-sheet{padding:0}
   .wrap{width:100%;max-width:none}
   .cv-sheet-head{padding:0 0 10px}
@@ -378,6 +378,7 @@ h3{font-weight:750}
   .cv-section{padding:11px 0 12px;break-inside:auto}
   .cv-section h2{font-size:9pt;margin-bottom:9px}
   .cv-section h3{font-size:9pt}
+  .cv-entry-head>span{color:#707070}
   .cv-section p,.cv-section li{font-size:8.2pt;line-height:1.35}
   .cv-entry{break-inside:avoid;margin-bottom:13px}
   .cv-section li+li{margin-top:3px}
